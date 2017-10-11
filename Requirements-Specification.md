@@ -1,6 +1,7 @@
 use case 1:
 
 | Use Case Name     | Habits_add |
+| ------------- | ------------- |
 | Participating Actors| App user that would like to add a neww habit |
 | Goal | User success add habit  |
 |Trigger |user choose which days of a week that this habit occur |
