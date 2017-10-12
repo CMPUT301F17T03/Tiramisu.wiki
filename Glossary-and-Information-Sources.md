@@ -2,6 +2,8 @@
 
 # COMMENT
 
+# DETAIL
+
 # HABIT
 
 # HISTORY
@@ -9,6 +11,10 @@
 # MAP
 
 # PARTICIPANT
+
+# PLAN
+
+# STATISTICAL STATUS
 
 
 
