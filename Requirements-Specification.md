@@ -91,6 +91,28 @@ Exceptions:
 | 5.3.1| show a notice that the input name/reason is too long|
 | 5.3.2| go back and ask user to input again|
 
+use case 2.3:
+
+
+| Use Case Name     | Habits_delete |
+| ------------- | ------------- |
+| Participating Actors| participants that would like to delete a habit |
+| Goal | User success delete a habit  |
+| Trigger | Participant click delete button |
+| Precondition | User is now viewing the information of a habit|
+| Postcondition | On success this habit is deleted by user  |
+Basic Flow:
+| 1| Participant click delete button|
+| 2| ask whether user confirm to delete|
+| 3| delete all the information of this habit|
+| 4| go back to habits list |
+Exceptions:
+| | |
+
+
+
+
+
 | | |
 
 
