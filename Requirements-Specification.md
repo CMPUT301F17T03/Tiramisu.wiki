@@ -109,9 +109,44 @@ Basic Flow:
 Exceptions:
 | | |
 
+use case 3:
 
 
+| Use Case Name     | Need_to_do |
+| ------------- | ------------- |
+| Participating Actors| participants that would like to see what is need to do today |
+| Goal | User success view what is need to do today  |
+| Trigger | Participant click today button or open the app|
+| Precondition | ################################|
+| Postcondition | On success system shows habit need to do today  |
+Basic Flow:
+| 1| user click today or open the app|
+| 2| System pass in today's date to find which habit date match today|
+| 3| System shows what is need to do today|
+Exception:
+| 2.1| If there is nothing found on today|
+| 2.1.1| Tell user there is no plan today|
 
+use case 4:
+
+| Use Case Name     | habit_stat |
+| ------------- | ------------- |
+| Participating Actors| participants that would like to see how closely he fit the plan |
+| Goal | User success view how closely he fit the plan  |
+| Trigger | Participant click statistic|
+| Precondition | user is on the habit type page|
+| Postcondition | On success system shows a plot and calculate the percentage of this type's habit is followed  |
+Basic Flow:
+| 1| user click statistic|
+| 2| System makes a bar chart that shows planned habits and followed habits|
+| 3| System calculate and show the percentage of habits followed on this type|
+Exception:
+| | |
+
+use case 5:
+
+| 2.1| If there is nothing found on today|
+| 2.1.1| Tell user there is no plan today|
 
 | | |
 
