@@ -1,4 +1,9 @@
 use case 1:
+#question about As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start.
+#Should I write go to Use case x.x or go to use case name
+#Should use case be written in a sequence(login - view - edit)
+#Should all use cases under use case 2 be named as UC 2.1, UC 2.2 .....
+
 
 | Use Case Name     | Habits_add |
 | ------------- | ------------- |
@@ -48,18 +53,43 @@ use case 2.1:
 | Participating Actors| participants that would like to view a habit |
 | Goal | User success view a habit  |
 | Trigger | participant user select a habit from the habit list |
-| Precondition | There are some habits listed  |
+| Precondition | All the habits are listed  |
 | Postcondition | On success all the information about this habit will be shown  |
 Basic Flow:
 | 1| User select a habit from the habit list|
 | 2| System shows the information of the selected list|
 | 3| System makes two buttons "edit" and "delete" |
 Exceptions:
-| 1.1| If there is no habit saved |
-| 1.1.1| show a notice that no habit is saved|
+| |  |
 
 
+use case 2.2:
 
+
+| Use Case Name     | Habits_edit |
+| ------------- | ------------- |
+| Participating Actors| participants that would like to edit a habit |
+| Goal | User success edit a habit  |
+| Trigger | Participant click edit button |
+| Precondition | User is now viewing the information of a habit|
+| Postcondition | On success the habit is changed by user  |
+Basic Flow:
+| 1| User click edit button while viewing the information of a habit|
+| 2| list all the elements can be edit, habit title, reason, and date to start|
+| 3| make a button named save, beside the elements to be edit |
+| 4| prompt user to edit them|
+| 5| User save the change by press "save" button|
+| 6| Save user input and go back to Habits_view| 
+Exceptions:
+| 5.1| if user input nothing| 
+| 5.1.1| show a notice that input can't be null| 
+| 5.1.2| go back and ask user to input again | 
+| 5.2| if user input a date not in yyyy-mm-dd format| 
+| 5.2.1| show a notice that input date should be yyyy-mm-dd format| 
+| 5.2.2| go back and ask user to input again|
+| 5.3| if user input a habit name over 20 characters or reason over 30 characters |
+| 5.3.1| show a notice that the input name/reason is too long|
+| 5.3.2| go back and ask user to input again|
 
 | | |
 
