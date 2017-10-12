@@ -20,6 +20,9 @@ Exceptions:
 | 2.2| if user input a date not in yyyy-mm-dd format| 
 | 2.2.1| show a notice that input date should be yyyy-mm-dd format| 
 | 2.2.2| go back and ask user to input again|
+
+
+
 | | |
 | | |
 
