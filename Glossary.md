@@ -1,1 +1,1 @@
-Glossry
+Glossary
