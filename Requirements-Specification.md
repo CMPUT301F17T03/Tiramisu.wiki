@@ -109,7 +109,23 @@ Basic Flow:
 Exceptions:
 | | |
 
-use case 3:
+
+use case 2.4:
+
+| Use Case Name     | list_event |
+| ------------- | ------------- |
+| Participating Actors| participants that would like to view the event of a habit |
+| Goal | User success view the list of all the events under this habit  |
+| Trigger | Participant click "View Event"|
+| Precondition | user is on habit view page|
+| Postcondition | On success user success view the list of all the events under this habit|
+Basic Flow:
+| 1| Participant click "View Event"|
+| 2| System make a list view of all the events under this habit|
+Exception:
+| 2.1| If there is no event under this habit|
+| 2.1.1| show a notice that no event is saved|
+| 2.1.2| go back |
 
 
 | Use Case Name     | Need_to_do |
