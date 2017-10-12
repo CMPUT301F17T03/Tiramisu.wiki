@@ -145,7 +145,6 @@ Exception:
 
 use case 5:
 
-
 | Use Case Name     | add_event |
 | ------------- | ------------- |
 | Participating Actors| participants that would like to add the event following his plan |
@@ -153,8 +152,40 @@ use case 5:
 | Trigger | Participant click event|
 | Precondition | user is on main page|
 | Postcondition | On success user success add the event |
+Basic Flow:
+| 1| user click event|
+| 2| System checks today what is on the plan|
+| 3| System makes a list view of habits that should be happened today|
+| 4| System prompt user to click one of the listed habits to add a event |
+| 5| System prompt user to comment on the event|
+| 6| User can click "complete this event" to finish add event|
+Exception:
+| 2.1| If there is no plan on today|
+| 2.1.1| Tell user there is no plan today|
+| 5.1| if user input the comment with over 20 characters |
+| 5.1.1| show a notice that the comment is too long|
+| 5.1.2| go back and ask user to input again|
 
-| | |
+
+use case 5.1:
+
+| Use Case Name     | event_image |
+| ------------- | ------------- |
+| Participating Actors| participants that would like to add a photo to the event |
+| Goal | User success add a photo to the event  |
+| Trigger | Participant click "ADD PHOTO"|
+| Precondition | user is on event page|
+| Postcondition | On success user success add the photo to the event|
+Basic Flow:
+| 1| user click "ADD PHOTO"|
+| 2| user is prompt to select a photo|
+| 3| user is prompt to confirm his select|
+| 4| the photo is saved to data base under this event|
+| 5| Show a message to tell that the photo is successfully added|
+exception:
+| 3.1| if the image is not fit the size or too big|
+| 3.1.1| show a notice that the photo is not in fitting size|
+| 3.1.2| go back and ask user to select photo again|
 
 
 
