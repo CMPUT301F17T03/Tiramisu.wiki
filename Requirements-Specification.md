@@ -26,16 +26,37 @@ Exceptions:
 
 use case 2:
 
-| Use Case Name     | Habits_view |
+| Use Case Name     | Habits_list |
 | ------------- | ------------- |
-| Participating Actors| participants that would like to view habits |
-| Goal | User success view habits  |
+| Participating Actors| participants that would like to list all habits |
+| Goal | User success list habits  |
 | Trigger | participant choose view habit option |
 | Precondition | There are some habits already saved  |
-| Postcondition | On success, a new habit will be added |
+| Postcondition | On success a list view will be shown that contain all the lists |
+Basic Flow:
+| 1| User click view habits|
+| 2| System makes a list view that shows all the list|
+Exceptions:
+| 2.1| If there is no habit saved |
+| 2.1.1| show a notice that no habit is saved|
+| 2.1.2| go back and ask user to add******************|
 
+use case 2.1:
 
-
+| Use Case Name     | Habits_view |
+| ------------- | ------------- |
+| Participating Actors| participants that would like to view a habit |
+| Goal | User success view a habit  |
+| Trigger | participant user select a habit from the habit list |
+| Precondition | There are some habits listed  |
+| Postcondition | On success all the information about this habit will be shown  |
+Basic Flow:
+| 1| User select a habit from the habit list|
+| 2| System shows the information of the selected list|
+| 3| System makes two buttons "edit" and "delete" |
+Exceptions:
+| 1.1| If there is no habit saved |
+| 1.1.1| show a notice that no habit is saved|
 
 
 
