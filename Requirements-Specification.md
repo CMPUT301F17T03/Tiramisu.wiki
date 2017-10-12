@@ -25,6 +25,7 @@ Exceptions:
 | 2.3.2| go back and ask user to input again|
 
 use case 2:
+
 | Use Case Name     | Habits_view |
 | ------------- | ------------- |
 | Participating Actors| participants that would like to view habits |
