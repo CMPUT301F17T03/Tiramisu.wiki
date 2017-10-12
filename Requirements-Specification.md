@@ -145,8 +145,14 @@ Exception:
 
 use case 5:
 
-| 2.1| If there is nothing found on today|
-| 2.1.1| Tell user there is no plan today|
+
+| Use Case Name     | add_event |
+| ------------- | ------------- |
+| Participating Actors| participants that would like to add the event following his plan |
+| Goal | User success add a event  |
+| Trigger | Participant click event|
+| Precondition | user is on main page|
+| Postcondition | On success user success add the event |
 
 | | |
 
