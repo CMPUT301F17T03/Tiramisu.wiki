@@ -15,7 +15,7 @@
 
 **Project 3: Object-Oriented Analysis and Design**
 **Deadline:** Monday, 23 October 2017
-* ** Tasks: **
+* ** Tasks**: 
 1. Addressing Feedback -- TBA, one group member 
 2. Object-Oriented Analysis and Design -- everyone should design and select the best parts and merge (by 19 October )
 3. Unit Testing: TBA, two group members (by 22 October )
@@ -23,7 +23,7 @@
 
 **Project 4: Half-Way Prototype**
 **Deadline:** Monday, 13 November 2017  
-* ** Tasks: **
+* **Tasks**:
 1. Addressing Feedback -- TBA, one group member
 2. Code Base of Prototype -- TBA, All group members (by 10 November)
 3. Code Documentation -- TBA, one group member (by 11 November)
@@ -42,7 +42,7 @@ Habit History -- two group member (by 8 November)
            
 **Project 5: Final Prototype:**
 **Deadline:** Monday, 4 December 2017
-* ** Tasks:**
+* **Tasks**:
 1. Addressing Feedback -- TBA, one group member
 2. Code Base of Prototype -- TBA, All group members (by 31 November)
 3. Code Documentation -- TBA, one group member (by 3 December )
