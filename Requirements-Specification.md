@@ -4,20 +4,20 @@
 |-------------| ------------- | ------------- |
 |US 01.01.01 |[Habits_add ](#us-010101)|US 01.01.01, US 01.06.01 |
 |US 01.01.02 |[week_select](#us-010102) |US 01.02.01 |
-|US 01.02.01 |[Habits_list  ](#us-010201) | |
-|US 01.02.02 |[Habits_view  ](#us-010202) | |
-|US 01.02.03 |[Habits_edit  ](#us-010203) | |
-|US 01.02.04 |[Habits_delete  ](#us-010204) | |
-|US 01.02.05 |[list_event  ](#us-010205) | |
-|US 02.01.01 |[Need_to_do  ](#us-020101) | |
-|US 02.02.01 |[habit_stat  ](#us-020201) | |
-|US 02.03.01 |[add_event  ](#us-020301) | |
-|US 02.04.01 |[Event_Image ](#us-020401) | |
-|US 02.05.01 |[Event_edit  ](#us-020501) | |
-|US 02.06.01 |[Event_delete  ](#us-020601) | |
-|US 03.01.01 |[Habits_login  ](#us-030101) | |
-|US 03.02.01 |[Habits_signup ](#us-030201) | |
-|US 04.01.01 |[Habit_history  ](#us-040101) | |
+|US 01.02.01 |[Habits_list  ](#us-010201) |US 01.03.01 |
+|US 01.02.02 |[Habits_view  ](#us-010202) |US 01.03.01 |
+|US 01.02.03 |[Habits_edit  ](#us-010203) |US 01.04.01, US 01.06.01 |
+|US 01.02.04 |[Habits_delete  ](#us-010204) |US 01.05.01 |
+|US 01.02.05 |[list_event  ](#us-010205) |US 02.04.01 |
+|US 02.01.01 |[Need_to_do  ](#us-020101) |US 01.07.01 |
+|US 02.02.01 |[habit_stat  ](#us-020201) |US 01.08.01 |
+|US 02.03.01 |[add_event  ](#us-020301) |US 02.01.01,US 02.02.01 |
+|US 02.04.01 |[Event_Image ](#us-020401) |US 02.03.01,US 02.07.01 |
+|US 02.05.01 |[Event_edit  ](#us-020501) |US 02.05.01 |
+|US 02.06.01 |[Event_delete  ](#us-020601) |US 02.06.01 |
+|US 03.01.01 |[Habits_login  ](#us-030101) |US 03.01.01 |
+|US 03.02.01 |[Habits_signup ](#us-030201) |US 03.01.01 |
+|US 04.01.01 |[Habit_history  ](#us-040101) |US 04.01.01,US 04.01.02，US 04.01.03 |
 |US 05.01.01 |[Attach_location_to_Habit_Event  ](#us-050101) | |
 |US 05.02.01 |[View_Map_of_Habit_Event  ](#us-050201) | |
 |US 05.03.01 |[View_Map_of_Habits_from_Friends ](#us-050301) | |
