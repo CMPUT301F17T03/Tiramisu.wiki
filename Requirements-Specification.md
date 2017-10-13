@@ -343,7 +343,7 @@ Basic Flow:
 Exception:
 | | |
 
-# UC 05.01.01
+# US 05.01.01
 
 | Use Case Name     | Attach_location_to_Habit_Event |
 | ------------- | ------------- |
@@ -363,7 +363,7 @@ Exceptions:
 | 1.1.1| go back to the habit view figure without saving location data| 
 
 
-# UC 05.02.01
+# US 05.02.01
 
 | Use Case Name     | View_Map_of_Habit_Event |
 | ------------- | ------------- |
@@ -378,7 +378,7 @@ Basic Flow:
 Exceptions:
 | |                                                   | 
 
-# UC 05.03.01
+# US 05.03.01
 
 | Use Case Name     | View_Map_of_Habits_from_Friends|
 | ------------- | ------------- |
@@ -398,7 +398,7 @@ Exceptions:
 | |                                                        | 
 
 
-# UC 05.04.01
+# US 05.04.01
 
 | Use Case Name     | Highlight_locations |
 | ------------- | ------------- |
@@ -416,7 +416,7 @@ Basic Flow:
 Exceptions:
 | |                                                     | 
 
-# UC 06.01.01
+# US 06.01.01
 
 | Use Case Name     | AddDeleteEditWhileOffline  |
 | ------------- | ------------- |
