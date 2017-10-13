@@ -1,27 +1,27 @@
 
-|Use Case|User Stories Satisfies|
-| ------------- | ------------- |
-|[Habits_add ](#us-010101)|US 01.01.01, US 01.06.01 |
-|[week_select](#us-010102) |US 01.02.01 |
-|[Habits_list  ](#us-010201) | |
-|[Habits_view  ](#us-010202) | |
-|[Habits_edit  ](#us-010203) | |
-|[Habits_delete  ](#us-010204) | |
-|[list_event  ](#us-010205) | |
-|[Need_to_do  ](#us-020101) | |
-|[habit_stat  ](#us-020201) | |
-|[add_event  ](#us-020301) | |
-|[Event_Image ](#us-020401) | |
-|[Event_edit  ](#us-020501) | |
-|[Event_delete  ](#us-020601) | |
-|[Habits_login  ](#us-030101) | |
-|[Habits_signup ](#us-030201) | |
-|[Habit_history  ](#us-040101) | |
-|[Attach_location_to_Habit_Event  ](#us-050101) | |
-|[View_Map_of_Habit_Event  ](#us-050201) | |
-|[View_Map_of_Habits_from_Friends ](#us-050301) | |
-|[Highlight_locations  ](#us-050401) | |
-|[AddDeleteEditWhileOffline   ](#us-060101) | |
+||Use Case|User Stories Satisfies|
+|| ------------- | ------------- |
+||[Habits_add ](#us-010101)|US 01.01.01, US 01.06.01 |
+||[week_select](#us-010102) |US 01.02.01 |
+||[Habits_list  ](#us-010201) | |
+||[Habits_view  ](#us-010202) | |
+||[Habits_edit  ](#us-010203) | |
+||[Habits_delete  ](#us-010204) | |
+||[list_event  ](#us-010205) | |
+||[Need_to_do  ](#us-020101) | |
+||[habit_stat  ](#us-020201) | |
+||[add_event  ](#us-020301) | |
+||[Event_Image ](#us-020401) | |
+||[Event_edit  ](#us-020501) | |
+||[Event_delete  ](#us-020601) | |
+||[Habits_login  ](#us-030101) | |
+||[Habits_signup ](#us-030201) | |
+||[Habit_history  ](#us-040101) | |
+||[Attach_location_to_Habit_Event  ](#us-050101) | |
+||[View_Map_of_Habit_Event  ](#us-050201) | |
+||[View_Map_of_Habits_from_Friends ](#us-050301) | |
+||[Highlight_locations  ](#us-050401) | |
+||[AddDeleteEditWhileOffline   ](#us-060101) | |
 
 
 
