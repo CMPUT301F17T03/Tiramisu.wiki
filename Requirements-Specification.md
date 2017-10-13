@@ -1,6 +1,7 @@
 
-
-
+|Use Case|User Stories Satisfies|
+|[Habits_add ](#01.01.01)|US 01.01.01, US 01.06.01 |
+| | |
 
 ###whether filter type and comment can be made in one button
 
@@ -18,7 +19,7 @@ Basic Flow:
 |  2| System remind participant that input date should be yyyy-mm-dd format|
 |  3| participant submits name, reason, and date to start  |
 |  4| System save the data and add a new habit to the database  |
-|  5| System goes back to the habit view figure  |
+|  5| System goes to week select  |
 Exceptions:
 | 2.1| if user input nothing| 
 | 2.1.1| show a notice that input can't be null| 
@@ -29,6 +30,23 @@ Exceptions:
 | 2.3| if user input a habit name over 20 characters or reason over 30 characters |
 | 2.3.1| show a notice that the input name/reason is too long|
 | 2.3.2| go back and ask user to input again|
+
+use case 01.01.02:
+
+| Use Case Name     | week_select|
+| ------------- | ------------- |
+| Participating Actors| participant that would like to select a date of week to do this habit |
+| Goal | User success add week to habit  |
+| Trigger |participant click finish add |
+| Precondition |user finished input information of add |
+| Postcondition | On success, a new habit will be added |
+Basic Flow:
+| 1| User click finish add|
+| 2| User is prompt to select which days of a week this habit should happen|
+| 3| User click Done|
+| 4| User's plan is saved|
+Exception:
+| | |
 
 use case 01.02.01:
 
