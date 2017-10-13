@@ -15,7 +15,7 @@ Participant can send follow request to other participant.
 once the request is granted, participant can view the followed participant's profile.
 
 # Geolocation
-Show the current location of the participant. participant can view habit event of the followed participant in nearby.
+Show the current location of the participant. participant can view habit event of the followed participant in nearby. Participant can also attach their current location into the habit event
 
 # History
 When habit is complete, participant can view it in history habit. Participant can view past habit event and filter them to see certain habit.
