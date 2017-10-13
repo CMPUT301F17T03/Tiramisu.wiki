@@ -3,8 +3,6 @@
 * The start dates will be the next date after finish the precious project part, and all assigned members should work together.
 * Everyone in our group will focus on different tasks, therefore, due dates for different tasks are different. 
 
-
-
 **Project 2: Requirements Analysis, Prototyping, Project Plan**
 
 **Deadline:** Friday, 13 October 2017
