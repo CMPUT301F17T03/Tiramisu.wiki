@@ -25,7 +25,7 @@
 |US 05.04.01 |[Highlight_locations  ](#us-050401) |US 06.04.01 |
 |US 06.01.01 |[Follow_request ](#us-060101) |US 05.02.01 |
 |US 06.02.01 |[Follow_grant  ](#us-060201) |US 05.03.01 |
-|US 06.03.01 |[View_habits_stat  ](#us-060301) | |
+|US 06.03.01 |[View_Followed_stat  ](#us-060301) | |
 |US 07.01.01 |[AddDeleteEditWhileOffline   ](#us-070101) |US 07.01.01 |
 |US 08.01.01 |[UniqueIdentity   ](#us-080101) | |
 
@@ -662,7 +662,7 @@ Exception 1:
 
 # US 06.03.01
 
-| Use Case Name     | View_habits_stat |
+| Use Case Name     | View_Followed_stat|
 | ------------- | ------------- |
 | Participating Actors| App users |
 | Goal |  Check all the habit statuses that actor is following|
