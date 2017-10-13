@@ -17,7 +17,6 @@ once the request is granted, participant can view the followed participant's pro
 # Geolocation
 Show the current location of the participant. participant can view habit event of the followed participant in nearby.
 
-
 # History
 When habit is complete, participant can view it in history habit. Participant can view past habit event and filter them to see certain habit.
 Participant can also search for past event by search for comments contain a certain words.
@@ -39,6 +38,9 @@ Each participant have their unique profile. profile contain username, and a uniq
 
 # Statistical Status 
 Each habit will have a indicator showing how closely the participant is following the plan.
+
+#Username
+Participant have to use their username to sign in into the habit tracker.
 
 
 
