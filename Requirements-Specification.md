@@ -52,6 +52,14 @@ Exceptions:
 | 2.3| if user input a habit name over 20 characters or reason over 30 characters |
 | 2.3.1| show a notice that the input name/reason is too long|
 | 2.3.2| go back and ask user to input again|
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
+|Test Source||
 
 # US 01.01.02
 
@@ -69,6 +77,14 @@ Basic Flow:
 | 4| User's plan is saved|
 Exception:
 | | |
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
+|Test Source||
 
 # US 01.02.01
 
@@ -86,6 +102,14 @@ Exceptions:
 | 2.1| If there is no habit saved |
 | 2.1.1| show a notice that no habit is saved|
 | 2.1.2| go back and ask user to add******************|
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
+|Test Source||
 
 # US 01.02.02
 
@@ -102,7 +126,14 @@ Basic Flow:
 | 3| System makes two buttons "edit" and "delete" |
 Exceptions:
 | |  |
-
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
+|Test Source||
 
 # US 01.02.03
 
@@ -131,6 +162,14 @@ Exceptions:
 | 5.3| if user input a habit name over 20 characters or reason over 30 characters |
 | 5.3.1| show a notice that the input name/reason is too long|
 | 5.3.2| go back and ask user to input again|
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
+|Test Source||
 
 # US 01.02.04
 
@@ -149,7 +188,14 @@ Basic Flow:
 | 4| go back to habits list |
 Exceptions:
 | | |
-
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
+|Test Source||
 
 # US 01.02.05
 
@@ -167,6 +213,14 @@ Exception:
 | 2.1| If there is no event under this habit|
 | 2.1.1| show a notice that no event is saved|
 | 2.1.2| go back |
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
+|Test Source||
 
 # US 02.01.01
 
@@ -184,6 +238,14 @@ Basic Flow:
 Exception:
 | 2.1| If there is nothing found on today|
 | 2.1.1| Tell user there is no plan today|
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
+|Test Source||
 
 # US 02.02.01
 
@@ -200,6 +262,14 @@ Basic Flow:
 | 3| System calculate and show the percentage of habits followed on this type|
 Exception:
 | | |
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
+|Test Source||
 
 # US 02.03.01
 
@@ -224,7 +294,14 @@ Exception:
 | 5.1| if user input the comment with over 20 characters |
 | 5.1.1| show a notice that the comment is too long|
 | 5.1.2| go back and ask user to input again|
-
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
+|Test Source||
 
 # US 02.04.01
 
@@ -245,7 +322,14 @@ exception:
 | 3.1| if the image is over 65536 bytes|
 | 3.1.1| show a notice that the photo is not in fitting size|
 | 3.1.2| go back and ask user to select photo again|
-
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
+|Test Source||
 
 # US 02.05.01
 
@@ -265,7 +349,14 @@ Exception:
 | 2.1| if user input the comment with over 20 characters |
 | 2.1.1| show a notice that the comment is too long|
 | 2.1.2| go back and ask user to input again|
-
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
+|Test Source||
 
 # US 02.06.01
 
@@ -284,6 +375,14 @@ Basic Flow:
 | 5| Show a information, delete success|
 Exception:
 | | |
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
+|Test Source||
 
 # US 03.01.01
 
@@ -302,6 +401,14 @@ Basic Flow:
 Exception:
 | 2.1| user input a wrong password to the username or the username is not exist|
 | 2.1.1| tell the user that the password is wrong or this is not a valid user|
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
+|Test Source||
 
 # US 03.02.01
 
@@ -321,6 +428,14 @@ Basic Flow:
 | 6| System goes to main page|
 Exception:
 | | |
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
+|Test Source||
 
 # US 04.01.01
 
@@ -342,6 +457,14 @@ Basic Flow:
 | 8| System show the information of the selected event|
 Exception:
 | | |
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
+|Test Source||
 
 # US 05.01.01
 
@@ -361,7 +484,14 @@ Basic Flow:
 Exceptions:
 | 1.1| if user does not choose to attach to the current location| 
 | 1.1.1| go back to the habit view figure without saving location data| 
-
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
+|Test Source||
 
 # US 05.02.01
 
@@ -377,6 +507,14 @@ Basic Flow:
 |  2| system displays a map with a list of habit history the participant had filtered|
 Exceptions:
 | |                                                   | 
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
+|Test Source||
 
 # US 05.03.01
 
@@ -396,7 +534,14 @@ Basic Flow:
 |  6| System displays the maps of the user's friends  |
 Exceptions:
 | |                                                        | 
-
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
+|Test Source||
 
 # US 05.04.01
 
@@ -415,6 +560,14 @@ Basic Flow:
 |  5| System will display a highlight sign on the of the event that the participant just chose |
 Exceptions:
 | |                                                     | 
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
+|Test Source||
 
 # US 06.01.01
 
@@ -439,5 +592,11 @@ Exception 2:
 | 2.2| Actor is not able to load the list of habits|
 | 2.2.1| A warning that no habit events exist is displayed to the user |
 | 2.2.2| Actor returns to the previous page |
-Related Artifacts:
-| |
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
+|Test Source||
