@@ -29,7 +29,7 @@
 |US 07.01.01 |[AddDeleteEditWhileOffline   ](#us-070101) |US 07.01.01 |
 |US 08.01.01 |[UniqueIdentity   ](#us-080101) | |
 
-###whether filter type and comment can be made in one button
+
 
 # US 01.01.01
 
