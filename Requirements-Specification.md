@@ -1,8 +1,8 @@
 
 |Use Case|User Stories Satisfies|
 | ------------- | ------------- |
-|[Habits_add ](#Habits_add )|US 01.01.01, US 01.06.01 |
-|[week_select](#week_select) |US 01.02.01 |
+|[Habits_add ](01.01.01 )|US 01.01.01, US 01.06.01 |
+|[week_select](01.01.02) |US 01.02.01 |
 |[ ]() | |
 |[ ]() | |
 |[ ]() | |
