@@ -9,6 +9,7 @@
 |US 01.02.03 |[Habits_edit  ](#us-010203) |US 01.04.01, US 01.06.01 |
 |US 01.02.04 |[Habits_delete  ](#us-010204) |US 01.05.01 |
 |US 01.02.05 |[list_event  ](#us-010205) |US 02.04.01 |
+|US 01.02.06 |[view_event  ](#us-010206) |US 02.04.01 |
 |US 02.01.01 |[Need_to_do  ](#us-020101) |US 01.07.01 |
 |US 02.02.01 |[habit_stat  ](#us-020201) |US 01.08.01 |
 |US 02.03.01 |[add_event  ](#us-020301) |US 02.01.01,US 02.02.01 |
@@ -216,6 +217,31 @@ Exception:
 | 2.1| If there is no event under this habit|
 | 2.1.1| show a notice that no event is saved|
 | 2.1.2| go back |
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
+|Test Source||
+
+
+# US 01.02.06
+
+| Use Case Name     | view_event |
+| ------------- | ------------- |
+| Participating Actors| participants that would like to view the event of a habit |
+| Goal | User success view the events under this habit  |
+| Trigger | Participant click a event from the list|
+| Precondition | user knows which event he would like to view|
+| Postcondition | On success user success view the information of the event|
+Basic Flow:
+| 1| user click a event from the list|
+| 2| System shows the information under this event|
+| 3| System shows the photo under this event|
+Exception:
+| | |
 |Qualities||
 |Constraints||
 |Includes||
