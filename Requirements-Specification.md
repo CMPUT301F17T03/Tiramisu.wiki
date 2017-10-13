@@ -14,9 +14,16 @@
 |[Event_Image ](#us-020401) | |
 |[Event_edit  ](#us-020501) | |
 |[Event_delete  ](#us-020601) | |
-|[ ]() | |
-|[ ]() | |
-|[ ]() | |
+|[Habits_login  ](#us-030101) | |
+|[Habits_signup ](#us-030201) | |
+|[Habit_history  ](#us-040101) | |
+|[Attach_location_to_Habit_Event  ](#us-050101) | |
+|[View_Map_of_Habit_Event  ](#us-050201) | |
+|[View_Map_of_Habits_from_Friends ](#us-050301) | |
+|[Highlight_locations  ](#us-050401) | |
+|[AddDeleteEditWhileOffline   ](#us-060101) | |
+
+
 
 ###whether filter type and comment can be made in one button
 
@@ -336,32 +343,7 @@ Basic Flow:
 Exception:
 | | |
 
-
-
-
-
-
-
-
-
-
-| | |
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-use case n:
+# UC 05.01.01
 
 | Use Case Name     | Attach_location_to_Habit_Event |
 | ------------- | ------------- |
@@ -381,7 +363,7 @@ Exceptions:
 | 1.1.1| go back to the habit view figure without saving location data| 
 
 
-use case m:
+# UC 05.02.01
 
 | Use Case Name     | View_Map_of_Habit_Event |
 | ------------- | ------------- |
@@ -396,8 +378,7 @@ Basic Flow:
 Exceptions:
 | |                                                   | 
 
-
-use case x:
+# UC 05.03.01
 
 | Use Case Name     | View_Map_of_Habits_from_Friends|
 | ------------- | ------------- |
@@ -417,7 +398,7 @@ Exceptions:
 | |                                                        | 
 
 
-use case y:
+# UC 05.04.01
 
 | Use Case Name     | Highlight_locations |
 | ------------- | ------------- |
@@ -435,7 +416,7 @@ Basic Flow:
 Exceptions:
 | |                                                     | 
 
-user case n
+# UC 06.01.01
 
 | Use Case Name     | AddDeleteEditWhileOffline  |
 | ------------- | ------------- |
