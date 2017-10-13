@@ -22,7 +22,11 @@
 |US 05.02.01 |[View_Map_of_Habit_Event  ](#us-050201) | |
 |US 05.03.01 |[View_Map_of_Habits_from_Friends ](#us-050301) | |
 |US 05.04.01 |[Highlight_locations  ](#us-050401) | |
-|US 06.01.01 |[AddDeleteEditWhileOffline   ](#us-060101) | |
+|US 06.01.01 |[Follow_request ](#us-060101) | |
+|US 06.02.01 |[Follow_grant  ](#us-060201) | |
+|US 06.03.01 |[View_habits_stat  ](#us-060301) | |
+|US 07.01.01 |[AddDeleteEditWhileOffline   ](#us-070101) | |
+|US 08.01.01 |[UniqueIdentity   ](#us-080101) | |
 
 
 
@@ -426,7 +430,8 @@ Basic Flow:
 | 3| User is prompt to enter the username|
 | 4| User is prompt to enter the password and confirm the password|
 | 5| User is prompt to click sign up now|
-| 6| System goes to main page|
+| 6| System is assigned a unique id to this username |
+| 7| System goes to main page|
 Exception:
 | | |
 |Qualities||
@@ -617,7 +622,7 @@ Basic Flow:
 |  4| Actor confirms his choice |
 |  5| The request is not shown on the list anymore |
 |  6| Actor can go with another request or goes back to last page/activity | 
-Exceptions 1:
+Exception 1:
 | 4.1| Confirmation fails to send |
 | 4.1.1| Message pops out to notify actor the problem |
 | 4.1.2| Confirmation is cached |
@@ -644,13 +649,14 @@ Basic Flow:
 |  1| Actor clicks in following_habit list |
 |  2| App displays the habit list in ordered by participant identifier |
 |  3| Actor can choose anyone to see the status of the selected habit |
-Exceptions 1:
+Exception:
 | |
 |Qualities||
 |Constraints||
 |Includes||
 |Extends||
 |Related Artifacts|US 01.02.02|
+| | US 08.01.01 |
 |Notes||
 |Open Issues||
 |Test Source||
@@ -670,7 +676,7 @@ Basic Flow:
 |  2| Actor chooses activity he wanna do |
 |  3| Changing during offline is stored in cache |
 |  4| Synchronization will be done automatically |
-Exceptions 1:
+Exception 1:
 | 2.1| Actor has no habit events |
 | 2.1.1| A warning that no habit events exist is displayed to the user |
 | 2.1.2| Actor returns to the previous page |
@@ -678,6 +684,40 @@ Exception 2:
 | 2.2| Actor is not able to load the list of habits|
 | 2.2.1| A warning that no habit events exist is displayed to the user |
 | 2.2.2| Actor returns to the previous page |
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
+|Test Source||
+
+# US 08.01.01
+| Use Case Name     | UniqueIdentity  |
+| ------------- | ------------- |
+| Participating Actors| New App users |
+| Goal | System assigns a unique id to new user automatically |
+| Trigger | New user clicks the signup to create a new account  |
+| Precondition | Actor fills all requirements and meets the constraints|
+| Postcondition |New account is created successfully |
+Basic Flow:
+|  1| Actor clicks on signup button |
+|  2| System prompts actor to enter the information |
+|  3| Actor enters all the information and does not violate any constraints |
+|  4| System assigns a unique id to new user automatically |
+Exception 1:
+| 3.1| Actor does not enter the proper information |
+| 3.1.1| System displays a warning message and ask actor tries again |
+| 3.1.2| Actor fixes the error and signup again |
+Exception 2:
+| 3.2| SignUp fails to send |
+| 3.2.1| Message pops out to notify actor the problem |
+| 3.2.2| System prompts to ask actor tries again when network is available |
+Exception 3:
+| 4.1| System fails to assign a unique id to actor’s new account |
+| 4.1.1| Message pops out to mention account is not created successfully |
+| 4.1.2| User is asked to sign up again or leaves the app |
 |Qualities||
 |Constraints||
 |Includes||
