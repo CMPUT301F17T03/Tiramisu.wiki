@@ -570,7 +570,92 @@ Exceptions:
 |Open Issues||
 |Test Source||
 
-# US 06.01.01
+US 06.01.01
+
+| Use Case Name | Follow_request |
+| ------------- | ---------------|
+|Participating Actors | App users|
+|Goal | Get permission from the other users to follow his habits statuses |
+|Trigger | Actor views the list of habits |
+|Precondition | Actor finds at least one habit that is interested |
+|Postcondition | The request sends successfully |
+Basic Flow:
+|  1| Actor clicks in habit list |
+|  2| Actor views the list until he finds one he wanna to follow |
+|  3| Actor requests for following |
+Exception 1:
+| 2.1| Actor does not find any interested habit to follow |
+| 2.1.1| Actor returns to last page/activity |
+Exception 2:
+| 3.1| Request fails to send |
+| 3.1.1| Message pops out to notify actor the problem |
+| 3.1.2| Request is cached |
+| 3.1.3| The request is sent again while the network is available |
+| 3.1.4| The user is being requested can see the request now |
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts| US 06.03.01 |
+|Notes||
+|Open Issues||
+|Test Source||
+
+# US 06.02.01
+
+| Use Case Name     | Follow_grant |
+| ------------- | ------------- |
+| Participating Actors| App users |
+| Goal |  Grant another participant permission to follow the statuses of all my habits|
+| Trigger | Actor clicks in Request list  |
+| Precondition | Actor gets at least one request from the other participants|
+| Postcondition | Approved is sent successfully |
+Basic Flow:
+|  1| Actor clicks in requests list |
+|  2| Actor gets requests from other participants |
+|  3| Actor has choices either to accept or to reject |
+|  4| Actor confirms his choice |
+|  5| The request is not shown on the list anymore |
+|  6| Actor can go with another request or goes back to last page/activity | 
+Exceptions 1:
+| 4.1| Confirmation fails to send |
+| 4.1.1| Message pops out to notify actor the problem |
+| 4.1.2| Confirmation is cached |
+| 4.1.3| Confirmation is sent again while the network is available |
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
+|Test Source||
+
+# US 06.03.01
+
+| Use Case Name     | View_habits_stat |
+| ------------- | ------------- |
+| Participating Actors| App users |
+| Goal |  Check all the habit statuses that actor is following|
+| Trigger | Actor clicks in following_habit list  |
+| Precondition | Actor is granted to follow at least one habit from the other participants|
+| Postcondition | Status of habits from other participants are shown properly |
+Basic Flow:
+|  1| Actor clicks in following_habit list |
+|  2| App displays the habit list in ordered by participant identifier |
+|  3| Actor can choose anyone to see the status of the selected habit |
+Exceptions 1:
+| |
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts|US 01.02.02|
+|Notes||
+|Open Issues||
+|Test Source||
+
+# US 07.01.01
 
 | Use Case Name     | AddDeleteEditWhileOffline  |
 | ------------- | ------------- |
