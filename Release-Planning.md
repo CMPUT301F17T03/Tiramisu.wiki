@@ -15,7 +15,7 @@
 
 **Project 3: Object-Oriented Analysis and Design**
 **Deadline:** Monday, 23 October 2017
-* ** Tasks**: 
+* **Tasks**:
 1. Addressing Feedback -- TBA, one group member 
 2. Object-Oriented Analysis and Design -- everyone should design and select the best parts and merge (by 19 October )
 3. Unit Testing: TBA, two group members (by 22 October )
@@ -33,6 +33,7 @@
 7. Reuse Statement -- TBA, one group member (by 12 November)
 
 **Details:**
+
 Code Base of Prototype:
 Login and signup account -- three group members (by 28 October)
 Habit -- four group members (by 2 November)
@@ -54,7 +55,8 @@ Habit History -- two group member (by 8 November)
 9. Demo Presentation -- TBA, one group member (by 3 December)
 10. Video Demo -- TBA, one group member (by 3 December)
 
-**Details: **
+**Details:**
+
 Code Base of Prototype:
 Habit following and sharing -- three group members (by 25 November)
 Geolocation and Maps -- two group members (by 18 November)
