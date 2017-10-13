@@ -3,11 +3,20 @@
 | ------------- | ------------- |
 |[Habits_add ](#us-010101)|US 01.01.01, US 01.06.01 |
 |[week_select](#us-010102) |US 01.02.01 |
+|[Habits_list  ](#us-010201) | |
+|[Habits_view  ](#us-010202) | |
+|[Habits_edit  ](#us-010203) | |
+|[Habits_delete  ](#us-010204) | |
+|[list_event  ](#us-010205) | |
+|[Need_to_do  ](#us-020101) | |
+|[habit_stat  ](#us-020201) | |
+|[add_event  ](#us-020301) | |
+|[Event_Image ](#us-020401) | |
+|[Event_edit  ](#us-020501) | |
+|[Event_delete  ](#us-020601) | |
 |[ ]() | |
 |[ ]() | |
 |[ ]() | |
-|[ ]() | |
-
 
 ###whether filter type and comment can be made in one button
 
@@ -54,7 +63,7 @@ Basic Flow:
 Exception:
 | | |
 
-#use case 01.02.01:
+# US 01.02.01
 
 | Use Case Name     | Habits_list |
 | ------------- | ------------- |
@@ -71,7 +80,7 @@ Exceptions:
 | 2.1.1| show a notice that no habit is saved|
 | 2.1.2| go back and ask user to add******************|
 
-use case 01.02.01:
+# US 01.02.02
 
 | Use Case Name     | Habits_view |
 | ------------- | ------------- |
@@ -88,7 +97,7 @@ Exceptions:
 | |  |
 
 
-use case 01.02.02:
+# US 01.02.03
 
 
 | Use Case Name     | Habits_edit |
@@ -116,7 +125,7 @@ Exceptions:
 | 5.3.1| show a notice that the input name/reason is too long|
 | 5.3.2| go back and ask user to input again|
 
-use case 01.02.03:
+# US 01.02.04
 
 
 | Use Case Name     | Habits_delete |
@@ -135,7 +144,7 @@ Exceptions:
 | | |
 
 
-use case 01.02.04:
+# US 01.02.05
 
 | Use Case Name     | list_event |
 | ------------- | ------------- |
@@ -152,7 +161,7 @@ Exception:
 | 2.1.1| show a notice that no event is saved|
 | 2.1.2| go back |
 
-use case 02.01.01:
+# US 02.01.01
 
 | Use Case Name     | Need_to_do |
 | ------------- | ------------- |
@@ -169,7 +178,7 @@ Exception:
 | 2.1| If there is nothing found on today|
 | 2.1.1| Tell user there is no plan today|
 
-use case 02.02.01:
+# US 02.02.01
 
 | Use Case Name     | habit_stat |
 | ------------- | ------------- |
@@ -185,7 +194,7 @@ Basic Flow:
 Exception:
 | | |
 
-use case 02.03.01:
+# US 02.03.01
 
 | Use Case Name     | add_event |
 | ------------- | ------------- |
@@ -210,7 +219,7 @@ Exception:
 | 5.1.2| go back and ask user to input again|
 
 
-use case 02.04.01:
+# US 02.04.01
 
 | Use Case Name     | Event_Image |
 | ------------- | ------------- |
@@ -231,7 +240,7 @@ exception:
 | 3.1.2| go back and ask user to select photo again|
 
 
-use case 02.05.01:
+# US 02.05.01
 
 | Use Case Name     | Event_edit |
 | ------------- | ------------- |
@@ -251,7 +260,7 @@ Exception:
 | 2.1.2| go back and ask user to input again|
 
 
-use case 02.06.01:
+# US 02.06.01
 
 | Use Case Name     | Event_delete |
 | ------------- | ------------- |
@@ -269,7 +278,7 @@ Basic Flow:
 Exception:
 | | |
 
-use case  03.01.01:
+# US 03.01.01
 
 | Use Case Name     | Habits_login |
 | ------------- | ------------- |
@@ -287,7 +296,7 @@ Exception:
 | 2.1| user input a wrong password to the username or the username is not exist|
 | 2.1.1| tell the user that the password is wrong or this is not a valid user|
 
-use case  03.02.01:
+# US 03.02.01
 
 | Use Case Name     | Habits_signup |
 | ------------- | ------------- |
@@ -306,7 +315,7 @@ Basic Flow:
 Exception:
 | | |
 
-use case  04.01.01:
+# US 04.01.01
 
 | Use Case Name     | Habit_history |
 | ------------- | ------------- |
