@@ -5,6 +5,7 @@
 
 
 **Project 2: Requirements Analysis, Prototyping, Project Plan**
+
 **Deadline:** Friday, 13 October 2017
 * **Tasks**:
 1. Requirements Specification -- Bowei Wang, Xinyi Zhuang, Irene Gao
@@ -14,6 +15,7 @@
 
 
 **Project 3: Object-Oriented Analysis and Design**
+
 **Deadline:** Monday, 23 October 2017
 * **Tasks**:
 1. Addressing Feedback -- TBA, one group member 
@@ -22,6 +24,7 @@
 
 
 **Project 4: Half-Way Prototype**
+
 **Deadline:** Monday, 13 November 2017  
 * **Tasks**:
 1. Addressing Feedback -- TBA, one group member
@@ -42,6 +45,7 @@ Code Base of Prototype:
 
            
 **Project 5: Final Prototype:**
+
 **Deadline:** Monday, 4 December 2017
 * **Tasks**:
 1. Addressing Feedback -- TBA, one group member
