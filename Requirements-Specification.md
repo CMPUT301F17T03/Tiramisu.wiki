@@ -303,17 +303,6 @@ Basic Flow:
 Exception:
 | | |
 
-use case  04.01.02:
-
-| Use Case Name     | Habit_history |
-| ------------- | ------------- |
-| Participating Actors| participants that would like to view the habit history|
-| Goal | User success view the list and the information of a history habit event|
-| Trigger | Participant click "HABIT EVENT HISTORY"|
-| Precondition | user is on the main page|
-| Postcondition | On success can view the information of a history habit event|
-Basic Flow:
-| 1|  |
 
 
 
