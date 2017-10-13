@@ -4,6 +4,7 @@
 * Everyone in our group will focus on different tasks, therefore, due dates for different tasks are different. 
 
 
+
 **Project 2: Requirements Analysis, Prototyping, Project Plan**
 
 **Deadline:** Friday, 13 October 2017
@@ -14,6 +15,7 @@
 4. Glossary and Information Sources -- Hongda Li
 
 
+
 **Project 3: Object-Oriented Analysis and Design**
 
 **Deadline:** Monday, 23 October 2017
@@ -21,6 +23,7 @@
 1. Addressing Feedback -- TBA, one group member 
 2. Object-Oriented Analysis and Design -- everyone should design and select the best parts and merge (by 19 October )
 3. Unit Testing: TBA, two group members (by 22 October )
+
 
 
 **Project 4: Half-Way Prototype**
@@ -44,6 +47,7 @@ Code Base of Prototype:
 * Habit History -- two group member (by 8 November)
 
            
+
 **Project 5: Final Prototype:**
 
 **Deadline:** Monday, 4 December 2017
