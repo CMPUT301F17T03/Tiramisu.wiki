@@ -4,12 +4,19 @@ Administrator has the ability to limit the size of the image that participant up
 # Comment
 Participant can add comment to habits, under 20 characters. Participant can search for habit base on comments.
 
+# Current Habit
+Show the habit that the participant show be happening today.
+
 # Detail
 Detail shows the title, reason, the start date and the days of the week when the habit should occur.
 
 # Follow
 Participant can send follow request to other participant. 
 once the request is granted, participant can view the followed participant's profile.
+
+# Geolocation
+Show the current location of the participant. participant can view habit event of the followed participant in nearby.
+
 
 # History
 When habit is complete, participant can view it in history habit. Participant can view past habit event and filter them to see certain habit.
