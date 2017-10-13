@@ -39,7 +39,7 @@ Each participant have their unique profile. profile contain username, and a uniq
 # Statistical Status 
 Each habit will have a indicator showing how closely the participant is following the plan.
 
-#Username
+# Username
 Participant have to use their username to sign in into the habit tracker.
 
 
