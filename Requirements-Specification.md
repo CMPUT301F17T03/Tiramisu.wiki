@@ -401,3 +401,29 @@ Basic Flow:
 |  5| System will display a highlight sign on the of the event that the participant just chose |
 Exceptions:
 | |                                                     | 
+
+user case n
+
+| Use Case Name     | AddDeleteEditWhileOffline  |
+| ------------- | ------------- |
+| Participating Actors| App users |
+| Goal | Synchronization while get connecting|
+| Trigger | Actor selects Add/Edit/Delete option  |
+| Precondition | Actor has signed in before offline|
+|  |Actor has at least one habit event in the list|
+| Postcondition |Actor has added/edited/deleted as he wants |
+Basic Flow:
+|  1| Actor is able to access the app while offline |
+|  2| Actor chooses activity he wanna do |
+|  3| Changing during offline is stored in cache |
+|  4| Synchronization will be done automatically |
+Exceptions 1:
+| 2.1| Actor has no habit events |
+| 2.1.1| A warning that no habit events exist is displayed to the user |
+| 2.1.2| Actor returns to the previous page |
+Exception 2:
+| 2.2| Actor is not able to load the list of habits|
+| 2.2.1| A warning that no habit events exist is displayed to the user |
+| 2.2.2| Actor returns to the previous page |
+Related Artifacts:
+| |
