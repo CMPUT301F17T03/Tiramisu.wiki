@@ -205,3 +205,103 @@ exception:
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+use case n:
+
+| Use Case Name     | Attach_location_to_Habit_Event |
+| ------------- | ------------- |
+| Participating Actors| participant that would like to attach the current location to a habit event |
+| Goal | User success attach current location  |
+| Trigger |participant choose the attach current location option |
+| Precondition |user knows they want to attach the current location|
+| Postcondition | On success, the user attaches to the current location to a habit event|
+Basic Flow:
+|  1| System will ask participant to choose if they want to attach to current location|
+|  2| participant check the little box of on the screen to attach the current location |
+|  3| System record the location information and data of the habit event  |
+|  4| participant click complete this event button to complete the choice  |
+|  5| System goes back to the habit view figure  |
+Exceptions:
+| 1.1| if user does not choose to attach to the current location| 
+| 1.1.1| go back to the habit view figure without saving location data| 
+
+
+use case m:
+
+| Use Case Name     | View_Map_of_Habit_Event |
+| ------------- | ------------- |
+| Participating Actors| participant that would like to view a map of habit events |
+| Goal | User success view a map of habit events  |
+| Trigger |participant choose to view the map of habits  |
+| Precondition |user knows they want to view the map of habit event|
+| Postcondition | On success, the user can see a map of habit events|
+Basic Flow:
+|  1| participant choose the button to view the map|
+|  2| system displays a map with a list of habit history the participant had filtered|
+Exceptions:
+| |                                                   | 
+
+
+use case x:
+
+| Use Case Name     | View_Map_of_Habits_from_Friends|
+| ------------- | ------------- |
+| Participating Actors| participant that would like to view maps of recent habit events from his following friends |
+| Goal | User success view the maps of recent habit events from his following friends  |
+| Trigger |participant choose the followed option from the map screen |
+| Precondition |users knows they want to view their friends' maps|
+| Postcondition | On success, the user views the maps of recent habit events from his following friends|
+Basic Flow:
+|  1| participant goes into the map page|
+|  2| System provides the option for participant to choose the friends' maps by listing a followed button|
+|  3| participant choose the followed button  |
+|  4| system displays the list of users friends |
+|  5| participant choose one of the friends from the list |
+|  6| System displays the maps of the user's friends  |
+Exceptions:
+| |                                                        | 
+
+
+use case y:
+
+| Use Case Name     | Highlight_locations |
+| ------------- | ------------- |
+| Participating Actors| participant that would like to highlight habit events |
+| Goal | User success highlight habit events of them or by participants they were following that are within 5 km of their current location|
+| Trigger |participant choose the highlight option|
+| Precondition |user knows they want to highlight habit events of them or by participants they were following that are within 5 km of their current location|
+| Postcondition | On success, the user highlight habit events of them or by participants they were following that are within 5 km of their current location|
+Basic Flow:
+|  1| participant enter the map and choose highlight option|
+|  2| System will display the list of users within 5 km of the participant's current location, including the participant himself with a start behind his name|
+|  3| System will ask participant to choose if they want to highlight the location on the map of the user or their friends|
+|  4| participant choose one of the users from the list|
+|  5| System will display a highlight sign on the of the event that the participant just chose |
+Exceptions:
+| |                                                     | 
