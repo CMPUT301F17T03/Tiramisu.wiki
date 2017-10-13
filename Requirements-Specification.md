@@ -22,9 +22,10 @@
 |US 05.02.01 |[View_Map_of_Habit_Event  ](#us-050201) | |
 |US 05.03.01 |[View_Map_of_Habits_from_Friends ](#us-050301) | |
 |US 05.04.01 |[Highlight_locations  ](#us-050401) | |
-|US 06.01.01 |[AddDeleteEditWhileOffline   ](#us-060101) | |
-
-
+|US 06.01.01 |[Follow_request    ](#us-060101) | |
+|US 06.02.01 |[Follow_grant](#us-060201) | |
+|US 06.03.01 |[View_habits_stat ](#us-060301) | |
+|US 07.01.01 |[AddDeleteEditWhileOffline      ](#us-070101) | |
 
 ###whether filter type and comment can be made in one button
 
@@ -570,7 +571,7 @@ Exceptions:
 |Open Issues||
 |Test Source||
 
-US 06.01.01
+# US 06.01.01
 
 | Use Case Name | Follow_request |
 | ------------- | ---------------|
