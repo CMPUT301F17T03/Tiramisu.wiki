@@ -2,7 +2,7 @@
 Administrator has the ability to limit the size of the image that participant upload.
 
 # Comment
-Participant can add comment to habits, under 20 characters.
+Participant can add comment to habits, under 20 characters. Participant can search for habit base on comments.
 
 # Detail
 Detail shows the title, reason, the start date and the days of the week when the habit should occur.
@@ -12,12 +12,17 @@ Participant can send follow request to other participant.
 once the request is granted, participant can view the followed participant's profile.
 
 # History
-When habit is complete, participant can view it in history habit. participant can also filter for certain history
+When habit is complete, participant can view it in history habit. Participant can view past habit event and filter them to see certain habit.
+Participant can also search for past event by search for comments contain a certain words.
 
 # Map
 A map show the habit activity of the nearby. participant can also view the past habit in the nearby map.
+
 # Offline
 Participant can still record, edit and delete habit, once they are online, all the change will be sync into the profile.
+
+# Plan 
+Participant can chose what days of the week that habit should occur.
 
 # Participant
 User of the habit tracker. 
@@ -27,8 +32,6 @@ Each participant have their unique profile. profile contain username, and a uniq
 
 # Statistical Status 
 Each habit will have a indicator showing how closely the participant is following the plan.
-
-
 
 
 
