@@ -1,9 +1,10 @@
-use case 1:
-#question about As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start.
-#Should I write go to Use case x.x or go to use case name
-#Should use case be written in a sequence(login - view - edit)
-#Should all use cases under use case 2 be named as UC 2.1, UC 2.2 .....
 
+
+
+
+###whether filter type and comment can be made in one button
+
+use case 01.01.01:
 
 | Use Case Name     | Habits_add |
 | ------------- | ------------- |
@@ -29,7 +30,7 @@ Exceptions:
 | 2.3.1| show a notice that the input name/reason is too long|
 | 2.3.2| go back and ask user to input again|
 
-use case 2:
+use case 01.02.01:
 
 | Use Case Name     | Habits_list |
 | ------------- | ------------- |
@@ -46,7 +47,7 @@ Exceptions:
 | 2.1.1| show a notice that no habit is saved|
 | 2.1.2| go back and ask user to add******************|
 
-use case 2.1:
+use case 01.02.01:
 
 | Use Case Name     | Habits_view |
 | ------------- | ------------- |
@@ -63,7 +64,7 @@ Exceptions:
 | |  |
 
 
-use case 2.2:
+use case 01.02.02:
 
 
 | Use Case Name     | Habits_edit |
@@ -91,7 +92,7 @@ Exceptions:
 | 5.3.1| show a notice that the input name/reason is too long|
 | 5.3.2| go back and ask user to input again|
 
-use case 2.3:
+use case 01.02.03:
 
 
 | Use Case Name     | Habits_delete |
@@ -110,7 +111,7 @@ Exceptions:
 | | |
 
 
-use case 2.4:
+use case 01.02.04:
 
 | Use Case Name     | list_event |
 | ------------- | ------------- |
@@ -127,6 +128,7 @@ Exception:
 | 2.1.1| show a notice that no event is saved|
 | 2.1.2| go back |
 
+use case 02.01.01:
 
 | Use Case Name     | Need_to_do |
 | ------------- | ------------- |
@@ -143,7 +145,7 @@ Exception:
 | 2.1| If there is nothing found on today|
 | 2.1.1| Tell user there is no plan today|
 
-use case 4:
+use case 02.02.01:
 
 | Use Case Name     | habit_stat |
 | ------------- | ------------- |
@@ -159,7 +161,7 @@ Basic Flow:
 Exception:
 | | |
 
-use case 5:
+use case 02.03.01:
 
 | Use Case Name     | add_event |
 | ------------- | ------------- |
@@ -173,8 +175,9 @@ Basic Flow:
 | 2| System checks today what is on the plan|
 | 3| System makes a list view of habits that should be happened today|
 | 4| System prompt user to click one of the listed habits to add a event |
-| 5| System prompt user to comment on the event|
-| 6| User can click "complete this event" to finish add event|
+| 5| User can make a comment on the event|
+| 6| User can add a photo to the event by click "ADD PHOTO"|
+| 7| User can click "complete this event" to finish add event|
 Exception:
 | 2.1| If there is no plan on today|
 | 2.1.1| Tell user there is no plan today|
@@ -183,14 +186,14 @@ Exception:
 | 5.1.2| go back and ask user to input again|
 
 
-use case 5.1:
+use case 02.04.01:
 
-| Use Case Name     | event_image |
+| Use Case Name     | Event_Image |
 | ------------- | ------------- |
 | Participating Actors| participants that would like to add a photo to the event |
 | Goal | User success add a photo to the event  |
 | Trigger | Participant click "ADD PHOTO"|
-| Precondition | user is on event page|
+| Precondition | user is on event_edit or event_add page|
 | Postcondition | On success user success add the photo to the event|
 Basic Flow:
 | 1| user click "ADD PHOTO"|
@@ -199,11 +202,118 @@ Basic Flow:
 | 4| the photo is saved to data base under this event|
 | 5| Show a message to tell that the photo is successfully added|
 exception:
-| 3.1| if the image is not fit the size or too big|
+| 3.1| if the image is over 65536 bytes|
 | 3.1.1| show a notice that the photo is not in fitting size|
 | 3.1.2| go back and ask user to select photo again|
 
 
+use case 02.05.01:
+
+| Use Case Name     | Event_edit |
+| ------------- | ------------- |
+| Participating Actors| participants that would like to edit the details of an event|
+| Goal | User success edit the event  |
+| Trigger | Participant click "edit"|
+| Precondition | user is on event_view page|
+| Postcondition | On success the event is edit by user|
+Basic Flow:
+| 1| User click "edit" |
+| 2| User can edit the comment of the event|
+| 3| User can edit the photo of the event|
+| 4| User can click "complete this event" to finish edit event|
+Exception:
+| 2.1| if user input the comment with over 20 characters |
+| 2.1.1| show a notice that the comment is too long|
+| 2.1.2| go back and ask user to input again|
+
+
+use case 02.06.01:
+
+| Use Case Name     | Event_delete |
+| ------------- | ------------- |
+| Participating Actors| participants that would like to delete an event|
+| Goal | User success delete the event  |
+| Trigger | Participant click "delete"|
+| Precondition | user is on event_view page|
+| Postcondition | On success the event is deleted by user|
+Basic Flow:
+| 1| User click "delete"|
+| 2| Ask user whether he confirm to delete the event|
+| 3| System delete the event|
+| 4| Go back to main page|
+| 5| Show a information, delete success|
+Exception:
+| | |
+
+use case  03.01.01:
+
+| Use Case Name     | Habits_login |
+| ------------- | ------------- |
+| Participating Actors| participants that would like to login this app|
+| Goal | User success login this app |
+| Trigger | Participant open this app|
+| Precondition | user is on the welcome page|
+| Postcondition | On success can get into the app and use all its functions|
+Basic Flow:
+| 1| User open app|
+| 2| User is prompt to enter username and password|
+| 3| User is prompt to click login to login |
+| 4| User login successfully, get to main page|
+Exception:
+| 2.1| user input a wrong password to the username or the username is not exist|
+| 2.1.1| tell the user that the password is wrong or this is not a valid user|
+
+use case  03.02.01:
+
+| Use Case Name     | Habits_signup |
+| ------------- | ------------- |
+| Participating Actors| participants that would like to sign up this app|
+| Goal | User success login or sign up to this app |
+| Trigger | Participant open this app|
+| Precondition | user is on the welcome page|
+| Postcondition | On success can get into the app and use all its functions|
+Basic Flow:
+| 1| User open app|
+| 2| User click sing up|
+| 3| User is prompt to enter the username|
+| 4| User is prompt to enter the password and confirm the password|
+| 5| User is prompt to click sign up now|
+| 6| System goes to main page|
+Exception:
+| | |
+
+use case  04.01.01:
+
+| Use Case Name     | Habit_history |
+| ------------- | ------------- |
+| Participating Actors| participants that would like to view the habit history|
+| Goal | User success view the list and the information of a history habit event|
+| Trigger | Participant click "HABIT EVENT HISTORY"|
+| Precondition | user is on the main page|
+| Postcondition | On success can view the information of a history habit event|
+Basic Flow:
+| 1| User click "HABIT EVENT HISTORY"|
+| 2| User enter the type that he would like to view|
+| 3| User is prompt to click Type to filter|
+| 4| User enter the comment that he would like to view|
+| 5| User is prompt to click Type to filter|
+| 6| System show the list of history event |
+| 7| User is prompt to click the event that would like to view|
+| 8| System show the information of the selected event|
+Exception:
+| | |
+
+use case  04.01.02:
+
+| Use Case Name     | Habit_history |
+| ------------- | ------------- |
+| Participating Actors| participants that would like to view the habit history|
+| Goal | User success view the list and the information of a history habit event|
+| Trigger | Participant click "HABIT EVENT HISTORY"|
+| Precondition | user is on the main page|
+| Postcondition | On success can view the information of a history habit event|
+Basic Flow:
+| 1|  |
 
 
 
@@ -213,10 +323,7 @@ exception:
 
 
 
-
-
-
-
+| | |
 
 
 
