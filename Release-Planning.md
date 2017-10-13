@@ -35,10 +35,10 @@
 **Details:**
 
 Code Base of Prototype:
-Login and signup account -- three group members (by 28 October)
-Habit -- four group members (by 2 November)
-Habit Events -- four group members (by 10 November )
-Habit History -- two group member (by 8 November)
+* Login and signup account -- three group members (by 28 October)
+* Habit -- four group members (by 2 November)
+* Habit Events -- four group members (by 10 November )
+* Habit History -- two group member (by 8 November)
 
            
 **Project 5: Final Prototype:**
@@ -58,7 +58,7 @@ Habit History -- two group member (by 8 November)
 **Details:**
 
 Code Base of Prototype:
-Habit following and sharing -- three group members (by 25 November)
-Geolocation and Maps -- two group members (by 18 November)
-Offline Behavior -- three group members (by 30 November)
-Wow -- TBA, need to discuss later : )
+* Habit following and sharing -- three group members (by 25 November)
+* Geolocation and Maps -- two group members (by 18 November)
+* Offline Behavior -- three group members (by 30 November)
+* Wow -- TBA, need to discuss later : )
