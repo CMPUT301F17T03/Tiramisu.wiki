@@ -1,28 +1,28 @@
 ### User Interface Explained In Diagrams
 
 
-[[doc/user_interface_imamge/StoryBoard.png]]
+[[http://raw.github.come/wiki/CMPUT301F17T03/Tiramisu/doc/user_interface_imamge/StoryBoard.png]]
 
 ## Login/Sign up Details
-[[doc/user_interface_imamge/login.png]]
+[[http://raw.github.come/wiki/CMPUT301F17T03/Tiramisu/doc/user_interface_imamge/login.png]]
 
 ## Home Screen Details
-[[doc/user_interface_imamge/HomeScreen.png]]
+[[http://raw.github.come/wiki/CMPUT301F17T03/Tiramisu/doc/user_interface_imamge/HomeScreen.png]]
 
 ## Habit Manager Details
-[[doc/user_interface_imamge/HabitManager.png]]
+[[http://raw.github.come/wiki/CMPUT301F17T03/Tiramisu/doc/user_interface_imamge/HabitManager.png]]
 
 ## Habit Viewer and Editor Details
-[[doc/user_interface_imamge/HabitViewEditor.png]]
+[[http://raw.github.come/wiki/CMPUT301F17T03/Tiramisu/doc/user_interface_imamge/HabitViewEditor.png]]
 
 ## Event Viewer and Editor Details
-[[doc/user_interface_imamge/EventViewEditor.png]]
+[[http://raw.github.come/wiki/CMPUT301F17T03/Tiramisu/doc/user_interface_imamge/EventViewEditor.png]]
 
 ## History Viewer Details
-[[doc/user_interface_imamge/HistoryViewer.png]]
+[[http://raw.github.come/wiki/CMPUT301F17T03/Tiramisu/doc/user_interface_imamge/HistoryViewer.png]]
 
 ## Following/Sharing Details
-[[doc/user_interface_imamge/shareCenter.png]]
+[[http://raw.github.come/wiki/CMPUT301F17T03/Tiramisu/doc/user_interface_imamge/shareCenter.png]]
 
 ## Map Details
-[[doc/user_interface_imamge/map.png]]
+[[http://raw.github.come/wiki/CMPUT301F17T03/Tiramisu/doc/user_interface_imamge/map.png]]
