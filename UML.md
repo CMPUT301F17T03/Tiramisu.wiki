@@ -1,0 +1,1 @@
+Document our initial object-oriented analysis and design using a UML class diagram, focusing on the most important anticipated classes, interfaces, and relationships. Include detail on key attributes and methods. 
