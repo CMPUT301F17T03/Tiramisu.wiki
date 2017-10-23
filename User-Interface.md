@@ -1,7 +1,7 @@
 ### User Interface Explained In Diagrams
 
 
-![StoryBoard](doc/user_interface_image/StoryBoard.jpg)
+![StoryBoard](doc/StoryBoard.jpg)
 
 ## Login/Sign up Details
 ![Login](doc/user_interface_image/login.jpg)
