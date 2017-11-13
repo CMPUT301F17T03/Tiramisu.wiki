@@ -89,7 +89,6 @@ Code Base of Prototype:
 |US 02.02.01 | habit_stat|US 01.08.01|
 |            | **Habits Events**|           |
 | US 02.03.01| add_event |US 02.01.01|
-| US 02.04.01|           |US 02.03.01|
 | US 02.04.01 | Event_View  |US 02.04.01|
 | US 02.05.01|  Event_Image |US 02.05.01|
 | US 02.06.01	| Event_delete|US 02.06.01|
