@@ -4,7 +4,7 @@ Project 4
 
 * [[UML|OOD]]
 
-* [[release planning|release planning]]
+* [[release planning|Release Planning]]
 
 * [[Reuse Statement|Reuse Statement]]
 
