@@ -128,7 +128,7 @@ US 02.06.01
 US 02.07.01
 
 
-**Habit History **-- three group members (by 22 November)
+**Habit History** -- three group members (by 22 November)
 
 US 04.02.01
 
@@ -151,4 +151,4 @@ US 06.04.01
 US 07.01.01
 
 
-**Wow **-- TBA, need to discuss later : )
+**Wow** -- TBA, need to discuss later : )
