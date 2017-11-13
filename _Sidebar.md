@@ -37,7 +37,7 @@ Project part 4
 
 * [[Code Documentation|Javadoc]]
 
-* [[UML|UML]]
+* [[UML|Object Oriented Design]]
 
 * [Test Cases](https://github.com/CMPUT301F17T03/Tiramisu/tree/master/app/src/androidTest/java/dizhang/com/example/tiramisu)
 
