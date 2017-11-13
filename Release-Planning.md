@@ -106,26 +106,49 @@ profile edit
 
 Code Base of Prototype:
 
-Habits -- two group members (by 15 November)
+**Habits** -- two group members (by 15 November)
 
 US 01.08.01
 
 
-Habits Events -- two group members (by 16 November)
+**Habits Events** -- two group members (by 16 November)
 
-US 02.01.01, US 02.02.01, US 02.03.01, US 02.04.01, US 02.05.01, US 02.06.01, US 02.07.01
+US 02.01.01
+
+US 02.02.01
+
+US 02.03.01
+
+US 02.04.01
+
+US 02.05.01
+
+US 02.06.01
+
+US 02.07.01
 
 
-Habit History -- three group members (by 22 November)
+**Habit History **-- three group members (by 22 November)
 
-US 04.02.01, US 04.03.01
+US 04.02.01
+
+US 04.03.01
 
 
+**Geolocation and Maps** -- three group members (by 28 November)
 
-Geolocation and Maps -- three group members (by 28 November)
+US 06.01.01
 
-US 06.01.01,US 06.02.01,US 06.03.01,US 06.04.01
-Offline Behavior -- three group members (by 30 November)
+US 06.02.01
+
+US 06.03.01
+
+US 06.04.01
+
+
+**Offline Behavior** -- three group members (by 30 November)
 
 US 07.01.01
-Wow -- TBA, need to discuss later : )
+
+
+**Wow **-- TBA, need to discuss later : )
