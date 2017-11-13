@@ -77,13 +77,12 @@ profile edit
 [US 04.01.01](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/View/HistoryActivity.java)
 
 
-**Share and Following **
-[US 05.01.01]
-(https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/View/RequestActivity.java)
+**Share and Following**
+
+[US 05.01.01](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/View/RequestActivity.java)
 
 
-[US 05.02.01]
-(https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/View/ShareActivity.java)
+[US 05.02.01](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/View/ShareActivity.java)
 
 [US 05.03.01](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/View/ShareActivity.java)
 
