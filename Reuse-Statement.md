@@ -1,9 +1,8 @@
 document instances of software reuse. Give proper credit to the original developers. Obtain approval for the use of third-party libraries as appropriate. 
 
+### **For project 4:**
 
-**For project 4:**
-
-[ConnectionDetector](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/Control/ConnectionDetector.java)
+[**ConnectionDetector**](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/Control/ConnectionDetector.java)
 
 
 source from: https://www.youtube.com/watch?v=9H4Ik9hqDlQ
@@ -12,7 +11,7 @@ source from: https://www.youtube.com/watch?v=9H4Ik9hqDlQ
 source from: https://stackoverflow.com/questions/30343011/how-to-check-if-an-android-device-is-online
 
 
-[EditProfileActivity](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/Control/EditProfileActivity.java)
+[**EditProfileActivity**](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/Control/EditProfileActivity.java)
 
 
 source from: https://www.youtube.com/watch?v=n7c3bIWcgZo
@@ -20,13 +19,13 @@ source from: https://www.youtube.com/watch?v=n7c3bIWcgZo
 
 
 
-[ElasticSearchController](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/Control/ElasticSearchController.java)
+[**ElasticSearchController**](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/Control/ElasticSearchController.java)
 
 
 source from: lab6 code
 
 
-[HabitNewActivity](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/Control/HabitNewActivity.java)
+[**HabitNewActivity**](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/Control/HabitNewActivity.java)
 
 
 source from: https://www.youtube.com/watch?v=hwe1abDO2Ag
@@ -34,7 +33,7 @@ source from: https://www.youtube.com/watch?v=hwe1abDO2Ag
 
 source from: https://www.youtube.com/watch?v=NGRV2qY9ZiU
 
-[LoginActivity](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/View/LoginActivity.java)
+[**LoginActivity**](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/View/LoginActivity.java)
 
 
 source from: https://stackoverflow.com/questions/30205771/android-login-page
@@ -42,5 +41,5 @@ source from: https://stackoverflow.com/questions/30205771/android-login-page
 
 
 
-**For project 5:**
+### **For project 5:**
 
