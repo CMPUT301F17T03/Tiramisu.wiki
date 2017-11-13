@@ -1,6 +1,6 @@
 Project 4
 
-** [[TA's Feedback|Feedback]]
+* [[TA's Feedback|Feedback]]
 
 * [[UML|OOD]]
 
