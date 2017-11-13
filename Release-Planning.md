@@ -52,7 +52,7 @@
 |US 01.02.04 |[Habits_delete  ](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/Control/EditHabitActivity.java) |US 01.05.01 |
 |US 02.01.01 |[Need_to_do  ](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/View/HabitViewActivity.java) |US 01.07.01 |
 |            |**Profile**|                   |
-|US 03.03.01 |[user_profile_edit](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/Control/EditProfileActivity.java) |US 03.01.01 |
+|US 03.03.01 |[user_profile_edit]( |US 03.01.01 |
 |US 03.01.01 |[Habits_login](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/View/LoginActivity.java) |US 03.01.01 |
 |US 03.03.01 |[user_profile ](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/View/ProfileActivity.java) |US 03.01.01 |
 |US 03.03.01 |[home_page ](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/View/ProfileActivity.java) |US 03.01.01 |
@@ -99,6 +99,8 @@ Code Base of Prototype:
 |            | **Habit History** |          |
 | US 04.01.01|Habit_history|US 04.02.01|
 |US 04.01.01 |Habit_history|US 04.03.01|
+|            |**Share and Following**|                   |
+US 06.03.01 |View_Followed_stat|US 05.03.01 |
 |            | **Geolocation and Maps** |                   |
 | US 05.01.01|Attach_location_to_Habit_Event|US 06.01.01|
 | US 05.02.01|View_Map_of_Habit_Event|US 06.02.01|
