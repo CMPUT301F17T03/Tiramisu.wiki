@@ -37,6 +37,8 @@ Project part 4
 
 * [[Code Documentation|Javadoc]]
 
+* [[UML|UML]]
+
 * [Test Cases](https://github.com/CMPUT301F17T03/Tiramisu/tree/master/app/src/androidTest/java/dizhang/com/example/tiramisu)
 
 * [[Release Planning|Release Planning]]
@@ -48,11 +50,14 @@ Project part 5
 
 * [[TA's Feedback|TA's Feedback]]
 
+* [[Code Documentation|Javadoc]]
+
 * [[UML|UML]]
+
+* [Test Cases](https://github.com/CMPUT301F17T03/Tiramisu/tree/master/app/src/androidTest/java/dizhang/com/example/tiramisu)
 
 * [[Release Planning|release planning]]
 
 * [[Reuse Statement|reuse statement]]
 
 * [[Demo Video|demo]]
-
