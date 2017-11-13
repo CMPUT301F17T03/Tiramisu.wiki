@@ -7,6 +7,15 @@ Project 0
 * [[group member|Home]]
 
 
+Project 1
+
+* [[TA's Feedback|TA's Feedback]]
+
+* [public repository](https://github.com/CMPUT301F17T03/Tiramisu/wiki)
+
+* [doc](https://github.com/CMPUT301F17T03/Tiramisu/tree/master/doc)
+
+
 
 Project 4
 
@@ -30,6 +39,5 @@ Project 5
 * [[reuse statement|reuse statement]]
 
 * [[demo video|demo]]
-
 
 
