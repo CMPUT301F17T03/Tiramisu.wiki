@@ -52,6 +52,7 @@
 |US 01.02.04 |[Habits_delete  ](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/Control/EditHabitActivity.java) |US 01.05.01 |
 |US 02.01.01 |[Need_to_do  ](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/View/HabitViewActivity.java) |US 01.07.01 |
 |            |**Profile**|                   |
+|US 03.03.01 |user_profile_edit |US 03.01.01 |
 |US 03.01.01 |[Habits_login](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/View/LoginActivity.java) |US 03.01.01 |
 |US 03.03.01 |[user_profile ](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/View/ProfileActivity.java) |US 03.01.01 |
 |US 03.03.01 |[home_page ](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/View/ProfileActivity.java) |US 03.01.01 |
@@ -94,7 +95,6 @@ Code Base of Prototype:
 | US 02.06.01	| Event_delete|US 02.06.01|
 | US 02.04.01 |Event_Image |US 02.07.01|
 |            |**Profile**|                   |
-|US 03.03.01 |user_profile_edit |US 03.01.01 |
 |US 03.03.01|Habits_signup| US 03.03.01       |
 |            | **Habit History** |          |
 | US 04.01.01|Habit_history|US 04.02.01|
