@@ -39,7 +39,12 @@ source from: https://www.youtube.com/watch?v=NGRV2qY9ZiU
 source from: https://stackoverflow.com/questions/30205771/android-login-page
 
 
+[**Unit Test**](https://github.com/CMPUT301F17T03/Tiramisu/tree/master/app/src/androidTest/java/dizhang/com/example/tiramisu)
+
+
+source from: lab7 code(roobotium), lab 6(junit)
+
+
 
 
 ### **For project 5:**
-
