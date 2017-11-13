@@ -1,8 +1,8 @@
 Project 4
 
-* [[TA's Feedback|Feedback]]
+* [[TA's Feedback|TA's Feedback]]
 
-* [[UML|OOD]]
+* [[UML|UML]]
 
 * [[release planning|Release Planning]]
 
@@ -11,14 +11,15 @@ Project 4
 
 Project 5
 
-* [[UML|OOD]]
+* [[TA's Feedback|TA's Feedback]]
+
+* [[UML|UML]]
 
 * [[release planning|release planning]]
 
 * [[reuse statement|reuse statement]]
 
 * [[demo video|demo]]
-
 
 
 
