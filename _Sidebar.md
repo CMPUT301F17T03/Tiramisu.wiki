@@ -1,5 +1,3 @@
-
-
 Project part 0
 
 * [[Group member|Home]]
@@ -56,5 +54,5 @@ Project part 5
 
 * [[Reuse Statement|reuse statement]]
 
-* [[demo video|demo]]
+* [[Demo Video|demo]]
 
