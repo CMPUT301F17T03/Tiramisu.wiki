@@ -89,24 +89,24 @@ Code Base of Prototype:
 |US number|tasks |User Stories Satisfies|
 |-------------| ------------- | ------------- |
 |            | **Habits**|                  |
-|US 02.02.01 | habit_stat|US 01.08.01|
+|US 02.02.01 | [habit_stat](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/View/HabitViewActivity.java)|US 01.08.01|
 |            | **Habits Events**|           |
-| US 02.03.01| add_event |US 02.01.01|
-| US 02.05.01|  Event_Image |US 02.05.01|
-| US 02.06.01	| Event_delete|US 02.06.01|
-| US 02.04.01 |Event_Image |US 02.07.01|
+| US 02.03.01| [add_event](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/Control/EditEventActivity.java) |US 02.01.01|
+| US 02.05.01|  [Event_Image](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/Control/EditEventActivity.java) |US 02.05.01|
+| US 02.06.01	| [Event_delete](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/Control/EditEventActivity.java)|US 02.06.01|
+| US 02.04.01 |[Event_Image](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/Control/EditEventActivity.java) |US 02.07.01|
 |            |**Profile**|                   |
-|US 03.03.01|Habits_signup| US 03.03.01       |
+|US 03.03.01|[Habits_signup](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/View/SignupActivity.java)| US 03.03.01       |
 |            | **Habit History** |          |
-| US 04.01.01|Habit_history|US 04.02.01|
-|US 04.01.01 |Habit_history|US 04.03.01|
+| US 04.01.01|[Habit_history](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/View/HistoryActivity.java)|US 04.02.01|
+|US 04.01.01 |[Habit_history](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/View/HistoryActivity.java)|US 04.03.01|
 |            |**Share and Following**|                   |
-US 06.03.01 |View_Followed_stat|US 05.03.01 |
+US 06.03.01 |[View_Followed_stat](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/View/ShareActivity.java)|US 05.03.01 |
 |            | **Geolocation and Maps** |                   |
-| US 05.01.01|Attach_location_to_Habit_Event|US 06.01.01|
-| US 05.02.01|View_Map_of_Habit_Event|US 06.02.01|
-| US 05.03.01|View_Map_of_Habits_from_Friends |US 06.03.01|
-| US 05.04.01|Highlight_locations|US 06.04.01|
+| US 05.01.01|[Attach_location_to_Habit_Event](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/Control/EditEventActivity.java)|US 06.01.01|
+| US 05.02.01|[View_Map_of_Habit_Event](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/View/MapActivity.java)|US 06.02.01|
+| US 05.03.01|[View_Map_of_Habits_from_Friends](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/View/MapActivity.java) |US 06.03.01|
+| US 05.04.01|[Highlight_locations](https://github.com/CMPUT301F17T03/Tiramisu/blob/master/app/src/main/java/dizhang/com/example/Control/EditEventActivity.java)|US 06.04.01|
 |            |  **Offline Behavior**         |            |
 | US 07.01.01| AddDeleteEditWhileOffline|US 07.01.01|
 |US 08.01.01| WOW|         |
