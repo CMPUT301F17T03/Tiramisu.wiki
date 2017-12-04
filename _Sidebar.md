@@ -54,6 +54,8 @@ Project part 5
 
 * [[UML|UML]]
 
+* [[Requirements Specification|Requirements Specification]]
+
 * [Test Cases](https://github.com/CMPUT301F17T03/Tiramisu/tree/master/app/src/androidTest/java/dizhang/com/example/tiramisu)
 
 * [[Release Planning|release planning]]
