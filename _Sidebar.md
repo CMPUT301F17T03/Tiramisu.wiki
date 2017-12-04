@@ -52,7 +52,7 @@ Project part 5
 
 * [[Code Documentation|Javadoc]]
 
-* [[UML|UML]]
+* [[UML|Object Oriented Design]]
 
 * [[Requirements Specification|Requirements Specification]]
 
